@@ -1,2 +1,2 @@
 print("My name is Michael")
-print("I like Python")
+print("I like python")
